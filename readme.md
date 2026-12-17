@@ -1,6 +1,6 @@
 # <p align="center">Hello, I'm Chris. </p>
 # <p align="center">I Convey and Articulate my Dreams into Reality. </p>
-<p align="center">I see patterns where others settle for complaceny. </p>
+<p align="center">I see patterns where others settle for complacency. </p>
 
 <h3 align="center">🕰️
 <p align="center">
